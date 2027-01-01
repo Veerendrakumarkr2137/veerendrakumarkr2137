@@ -166,9 +166,8 @@ Automated industrial data analytics.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Veerendrakumarkr2137&show_icons=true&hide_border=true&bg_color=0D0B24&title_color=FF9D42&icon_color=A78BFA&text_color=FFFFFF&border_radius=15" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Veerendrakumarkr2137&layout=compact&hide_border=true&bg_color=0D0B24&title_color=FF9D42&text_color=FFFFFF&border_radius=15" />
+<img width="48%" alt="Veerendra’s GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Veerendrakumarkr2137&amp;theme=tokyonight" />
+<img width="48%" alt="Most used languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Veerendrakumarkr2137&amp;theme=tokyonight" />
 
 <br><br>
 
