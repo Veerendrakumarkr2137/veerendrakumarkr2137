@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.webp" width="100%" alt="Veerendra Kumar K R"/>
+  <img src="./banner" width="100%" alt="Veerendra Kumar K R"/>
 </p>
 
 <div align="center">
